@@ -1,0 +1,23 @@
+# Weekly credit monitor: re-downloads the latest SEC filings for every company,
+# reruns the full pipeline and posts the portfolio summary (including any
+# 10-Q debt jumps) to the run page. Outputs are kept as a downloadable artifact.
+name: weekly-credit-monitor
+on:
+  schedule:
+    - cron: "0 7 * * 1"   # Mondays 07:00 UTC
+  workflow_dispatch:
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python run.py --refresh
+      - run: cat outputs/PORTFOLIO_SUMMARY.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: credit-outputs
+          path: outputs/
