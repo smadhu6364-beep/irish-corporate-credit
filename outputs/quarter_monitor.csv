@@ -1,0 +1,21 @@
+ticker,fy_end,quarter_end,annual_debt,quarter_debt,change_pct,material_change,accession,note,quarter_debt_method
+ALKS,2025-12-31,2026-09-30,0.0,1511750000.0,inf,True,0001193125-26-444507,"debt moved from 0m to 1,512m",long-term incl. current + short-term borrowings
+ETN,2025-12-31,2026-09-30,9895000000.0,20106000000.0,103.19,True,0001551182-26-000040,"debt moved from 9,895m to 20,106m",long-term incl. current + short-term borrowings
+AON,2025-12-31,2026-09-30,15249000000.0,28041000000.0,83.89,True,0001628280-26-067879,"debt moved from 15,249m to 28,041m",non-current + DebtCurrent
+NVT,2025-12-31,2026-09-30,1559800000.0,2181400000.0,39.85,True,0001628280-26-068596,"debt moved from 1,560m to 2,181m",long-term incl. current + short-term borrowings
+CRH,2025-12-31,2026-09-30,17653000000.0,19624000000.0,11.17,False,0000849395-26-000013,no material change,long-term incl. current + short-term borrowings
+ACN,2026-08-31,2026-11-30,10111758000.0,11008973000.0,8.87,False,0001467373-26-000057,no material change,non-current + DebtCurrent
+JAZZ,2025-12-31,2026-09-30,5358257000.0,5569400000.0,3.94,False,0001232524-26-000057,no material change,long-term incl. current + short-term borrowings
+ALLE,2025-12-31,2026-09-30,1980100000.0,2032000000.0,2.62,False,0001579241-26-000034,no material change,long-term incl. current + short-term borrowings
+SW,2025-12-31,2026-09-30,13773000000.0,14049000000.0,2.0,False,0001628280-26-069766,no material change,DebtAndCapitalLeaseObligations
+FLUT,2025-12-31,2026-09-30,12299000000.0,12277000000.0,-0.18,False,0001635327-26-000059,no material change,long-term incl. current + short-term borrowings
+LIN,2025-12-31,2026-09-30,26989000000.0,26702000000.0,-1.06,False,0001628280-26-068079,no material change,DebtLongtermAndShorttermCombinedAmount
+STE,2026-03-31,2026-09-30,1931700000.0,1893400000.0,-1.98,False,0001628280-26-070997,no material change,DebtLongtermAndShorttermCombinedAmount
+MDT,2026-04-24,2026-10-30,27961000000.0,27361000000.0,-2.15,False,0001628280-26-076741,no material change,non-current + DebtCurrent
+TT,2025-12-31,2026-09-30,4615100000.0,4217600000.0,-8.61,False,0001628280-26-068122,no material change,non-current + DebtCurrent
+PNR,2025-12-31,2026-09-30,1638600000.0,1484100000.0,-9.43,False,0000077360-26-000058,no material change,long-term incl. current + short-term borrowings
+PRGO,2025-12-31,2026-09-26,3640200000.0,3294100000.0,-9.51,False,0001585364-26-000162,no material change,DebtLongtermAndShorttermCombinedAmount
+STX,2026-07-03,2026-10-02,3603000000.0,2383000000.0,-33.86,False,0001137789-26-000309,no material change,DebtLongtermAndShorttermCombinedAmount
+JCI,2026-09-30,,9277000000.0,,,False,,no 10-Q filed since the last 10-K,
+ADNT,2026-09-30,,2352000000.0,,,False,,no 10-Q filed since the last 10-K,
+TEL,2026-09-25,,5639000000.0,,,False,,no 10-Q filed since the last 10-K,

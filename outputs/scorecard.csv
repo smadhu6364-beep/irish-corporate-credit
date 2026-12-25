@@ -1,0 +1,21 @@
+ticker,fy_end,years_used,debt_to_ebitda_latest,ffo_to_debt_latest,debt_to_ebitda_3y,ffo_to_debt_3y,cat_ffo_debt,cat_debt_ebitda,financial_risk_category,financial_risk_profile,ratios_disagree
+ALKS,2025-12-31,3,0.231,403.608,0.374,367.75,1,1,1,minimal,False
+ACN,2026-08-31,3,0.998,77.42,0.671,139.237,1,1,1,minimal,False
+TT,2025-12-31,3,1.186,67.618,1.25,63.123,1,1,1,minimal,False
+TEL,2026-09-25,3,1.196,74.226,1.302,68.568,1,1,1,minimal,False
+STE,2026-03-31,3,1.283,60.673,1.739,45.637,2,2,2,modest,False
+ETN,2025-12-31,3,1.662,48.043,1.772,45.317,2,2,2,modest,False
+LIN,2025-12-31,3,2.159,36.051,1.87,42.66,3,2,3,intermediate,True
+PNR,2025-12-31,3,1.638,51.183,1.909,40.688,3,2,3,intermediate,True
+CRH,2025-12-31,3,2.418,32.901,2.191,35.927,3,3,3,intermediate,False
+ALLE,2025-12-31,3,2.082,37.429,2.298,32.152,3,3,3,intermediate,False
+NVT,2025-12-31,3,1.975,27.241,2.767,22.425,4,3,4,significant,True
+JCI,2026-09-30,3,2.27,34.658,3.053,24.587,4,4,4,significant,False
+MDT,2026-04-24,3,3.013,23.714,3.13,22.696,4,4,4,significant,False
+SW,2025-12-31,3,3.031,23.475,3.439,23.657,4,4,4,significant,False
+STX,2026-07-03,3,0.886,103.989,3.703,48.131,2,4,4,significant,True
+ADNT,2026-09-30,3,3.148,18.528,3.213,19.396,5,4,5,aggressive,True
+AON,2025-12-31,3,3.38,17.932,3.498,18.7,5,4,5,aggressive,True
+JAZZ,2025-12-31,3,4.381,15.912,4.456,14.844,5,5,5,aggressive,False
+FLUT,2025-12-31,3,5.658,9.871,4.605,13.593,5,5,5,aggressive,False
+PRGO,2025-12-31,3,6.087,8.889,6.422,6.5,6,6,6,highly leveraged,False

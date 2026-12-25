@@ -1,0 +1,296 @@
+ticker,fy_end,check,status,detail
+ACN,2022-08-31,debt_consistency,pass,non-current + current 55m vs debt used 55m (+0.0%)
+ACN,2022-08-31,margin_sanity,pass,adj. EBITDA margin 18.6%
+ACN,2023-08-31,debt_consistency,pass,non-current + current 148m vs debt used 148m (+0.0%)
+ACN,2023-08-31,margin_sanity,pass,adj. EBITDA margin 17.3%
+ACN,2024-08-31,debt_consistency,pass,"non-current + current 1,025m vs debt used 1,025m (+0.0%)"
+ACN,2024-08-31,margin_sanity,pass,adj. EBITDA margin 18.1%
+ACN,2025-08-31,debt_vs_schedule,pass,"term debt 5,049m vs schedule 5,000m (+1%)"
+ACN,2025-08-31,debt_consistency,pass,"non-current + current 5,149m vs debt used 5,149m (+0.0%)"
+ACN,2025-08-31,margin_sanity,pass,adj. EBITDA margin 17.7%
+ACN,2026-08-31,debt_vs_schedule,pass,"term debt 10,012m vs schedule 10,000m (+0%)"
+ACN,2026-08-31,debt_consistency,pass,"non-current + current 10,112m vs debt used 10,112m (+0.0%)"
+ACN,2026-08-31,margin_sanity,pass,adj. EBITDA margin 18.1%
+ADNT,2022-09-30,debt_vs_schedule,info,"term debt 2,575m vs schedule 1,655m (+56%) - schedule has no 'after year 5' line, so it is partial"
+ADNT,2022-09-30,debt_consistency,pass,"non-current + current 2,578m vs debt used 2,578m (+0.0%)"
+ADNT,2022-09-30,margin_sanity,pass,adj. EBITDA margin 5.0%
+ADNT,2023-09-30,debt_vs_schedule,pass,"term debt 2,533m vs schedule 2,564m (-1%)"
+ADNT,2023-09-30,debt_consistency,pass,"non-current + current 2,535m vs debt used 2,535m (+0.0%)"
+ADNT,2023-09-30,margin_sanity,pass,adj. EBITDA margin 5.7%
+ADNT,2024-09-30,debt_vs_schedule,pass,"term debt 2,404m vs schedule 2,432m (-1%)"
+ADNT,2024-09-30,debt_consistency,pass,"non-current + current 2,405m vs debt used 2,405m (+0.0%)"
+ADNT,2024-09-30,margin_sanity,pass,adj. EBITDA margin 5.2%
+ADNT,2025-09-30,debt_vs_schedule,pass,"term debt 2,395m vs schedule 2,421m (-1%)"
+ADNT,2025-09-30,debt_consistency,pass,"non-current + current 2,397m vs debt used 2,397m (+0.0%)"
+ADNT,2025-09-30,margin_sanity,pass,adj. EBITDA margin 6.0%
+ADNT,2026-09-30,debt_vs_schedule,pass,"term debt 2,352m vs schedule 2,378m (-1%)"
+ADNT,2026-09-30,debt_consistency,pass,"non-current + current 2,352m vs debt used 2,352m (+0.0%)"
+ADNT,2026-09-30,margin_sanity,pass,adj. EBITDA margin 5.5%
+ALKS,2021-12-31,debt_consistency,pass,non-current + current 296m vs debt used 296m (+0.0%)
+ALKS,2021-12-31,margin_sanity,pass,adj. EBITDA margin 17.8%
+ALKS,2022-12-31,debt_consistency,pass,non-current + current 293m vs debt used 293m (+0.0%)
+ALKS,2022-12-31,margin_sanity,pass,adj. EBITDA margin 8.8%
+ALKS,2023-12-31,debt_consistency,pass,non-current + current 291m vs debt used 291m (+0.0%)
+ALKS,2023-12-31,margin_sanity,pass,adj. EBITDA margin 30.6%
+ALKS,2024-12-31,margin_sanity,pass,adj. EBITDA margin 30.0%
+ALKS,2025-12-31,margin_sanity,pass,adj. EBITDA margin 20.5%
+ALLE,2021-12-31,debt_vs_schedule,pass,"term debt 1,442m vs schedule 1,450m (-1%)"
+ALLE,2021-12-31,debt_consistency,pass,"non-current + current 1,442m vs debt used 1,442m (+0.0%)"
+ALLE,2021-12-31,margin_sanity,pass,adj. EBITDA margin 22.1%
+ALLE,2022-12-31,debt_vs_schedule,pass,"term debt 2,094m vs schedule 2,107m (-1%)"
+ALLE,2022-12-31,debt_consistency,pass,"non-current + current 2,094m vs debt used 2,094m (+0.0%)"
+ALLE,2022-12-31,margin_sanity,pass,adj. EBITDA margin 21.6%
+ALLE,2023-12-31,debt_vs_schedule,pass,"term debt 2,015m vs schedule 2,025m (-0%)"
+ALLE,2023-12-31,debt_consistency,pass,"non-current + current 2,015m vs debt used 2,015m (+0.0%)"
+ALLE,2023-12-31,margin_sanity,pass,adj. EBITDA margin 23.6%
+ALLE,2024-12-31,debt_vs_schedule,pass,"term debt 2,000m vs schedule 2,012m (-1%)"
+ALLE,2024-12-31,debt_consistency,pass,"non-current + current 2,000m vs debt used 2,000m (+0.0%)"
+ALLE,2024-12-31,margin_sanity,pass,adj. EBITDA margin 24.8%
+ALLE,2025-12-31,debt_vs_schedule,pass,"term debt 1,980m vs schedule 1,991m (-1%)"
+ALLE,2025-12-31,debt_consistency,pass,"non-current + current 1,980m vs debt used 1,980m (+0.0%)"
+ALLE,2025-12-31,margin_sanity,pass,adj. EBITDA margin 25.4%
+AON,2021-12-31,debt_vs_schedule,pass,"term debt 9,392m vs schedule 9,508m (-1%)"
+AON,2021-12-31,debt_consistency,pass,"non-current + current 9,392m vs debt used 9,392m (+0.0%)"
+AON,2021-12-31,margin_sanity,pass,adj. EBITDA margin 20.4%
+AON,2022-12-31,debt_vs_schedule,pass,"term debt 10,770m vs schedule 10,909m (-1%)"
+AON,2022-12-31,debt_consistency,pass,"non-current + current 10,770m vs debt used 10,770m (+0.0%)"
+AON,2022-12-31,margin_sanity,pass,adj. EBITDA margin 32.2%
+AON,2023-12-31,debt_vs_schedule,pass,"term debt 11,199m vs schedule 11,333m (-1%)"
+AON,2023-12-31,debt_consistency,pass,"non-current + current 11,199m vs debt used 11,199m (+0.0%)"
+AON,2023-12-31,margin_sanity,pass,adj. EBITDA margin 30.9%
+AON,2024-12-31,debt_vs_schedule,pass,"term debt 17,016m vs schedule 17,207m (-1%)"
+AON,2024-12-31,debt_consistency,pass,"non-current + current 17,016m vs debt used 17,016m (+0.0%)"
+AON,2024-12-31,margin_sanity,pass,adj. EBITDA margin 27.0%
+AON,2025-12-31,debt_vs_schedule,pass,"term debt 15,249m vs schedule 15,422m (-1%)"
+AON,2025-12-31,debt_consistency,pass,"non-current + current 15,249m vs debt used 15,249m (+0.0%)"
+AON,2025-12-31,margin_sanity,pass,adj. EBITDA margin 27.7%
+CRH,2021-12-31,margin_sanity,pass,adj. EBITDA margin 17.6%
+CRH,2022-12-31,debt_consistency,pass,"non-current + current 9,636m vs debt used 9,636m (+0.0%)"
+CRH,2022-12-31,margin_sanity,pass,adj. EBITDA margin 17.2%
+CRH,2023-12-31,debt_vs_schedule,pass,"term debt 11,535m vs schedule 11,535m (+0%)"
+CRH,2023-12-31,debt_consistency,pass,"non-current + current 11,642m vs debt used 11,642m (+0.0%)"
+CRH,2023-12-31,margin_sanity,pass,adj. EBITDA margin 18.5%
+CRH,2024-12-31,debt_vs_schedule,pass,"term debt 13,851m vs schedule 13,851m (+0%)"
+CRH,2024-12-31,debt_consistency,pass,"non-current + current 13,968m vs debt used 13,968m (+0.0%)"
+CRH,2024-12-31,margin_sanity,pass,adj. EBITDA margin 20.1%
+CRH,2025-12-31,debt_vs_schedule,pass,"term debt 17,533m vs schedule 17,533m (+0%)"
+CRH,2025-12-31,debt_consistency,pass,"non-current + current 17,653m vs debt used 17,653m (+0.0%)"
+CRH,2025-12-31,margin_sanity,pass,adj. EBITDA margin 21.2%
+ETN,2021-12-31,debt_vs_schedule,info,"term debt 8,566m vs schedule 4,546m (+88%) - schedule has no 'after year 5' line, so it is partial"
+ETN,2021-12-31,debt_consistency,pass,"non-current + current 8,579m vs debt used 8,579m (+0.0%)"
+ETN,2021-12-31,margin_sanity,pass,adj. EBITDA margin 21.0%
+ETN,2022-12-31,debt_vs_schedule,info,"term debt 8,331m vs schedule 3,088m (+170%) - schedule has no 'after year 5' line, so it is partial"
+ETN,2022-12-31,debt_consistency,pass,"non-current + current 8,655m vs debt used 8,655m (+0.0%)"
+ETN,2022-12-31,margin_sanity,pass,adj. EBITDA margin 20.2%
+ETN,2023-12-31,debt_vs_schedule,info,"term debt 9,261m vs schedule 4,002m (+131%) - schedule has no 'after year 5' line, so it is partial"
+ETN,2023-12-31,debt_consistency,pass,"non-current + current 9,269m vs debt used 9,269m (+0.0%)"
+ETN,2023-12-31,margin_sanity,pass,adj. EBITDA margin 22.0%
+ETN,2024-12-31,debt_vs_schedule,info,"term debt 9,152m vs schedule 3,099m (+195%) - schedule has no 'after year 5' line, so it is partial"
+ETN,2024-12-31,debt_consistency,pass,"non-current + current 9,152m vs debt used 9,152m (+0.0%)"
+ETN,2024-12-31,margin_sanity,pass,adj. EBITDA margin 23.5%
+ETN,2025-12-31,debt_vs_schedule,info,"term debt 9,894m vs schedule 3,755m (+163%) - schedule has no 'after year 5' line, so it is partial"
+ETN,2025-12-31,debt_consistency,pass,"non-current + current 9,895m vs debt used 9,895m (+0.0%)"
+ETN,2025-12-31,margin_sanity,pass,adj. EBITDA margin 23.4%
+FLUT,2022-12-31,margin_sanity,pass,adj. EBITDA margin 11.6%
+FLUT,2023-12-31,debt_consistency,pass,"non-current + current 7,056m vs debt used 7,056m (+0.0%)"
+FLUT,2023-12-31,margin_sanity,pass,adj. EBITDA margin 13.6%
+FLUT,2024-12-31,debt_vs_schedule,pass,"term debt 6,774m vs schedule 6,774m (+0%)"
+FLUT,2024-12-31,debt_consistency,pass,"non-current + current 6,736m vs debt used 6,774m (-0.6%)"
+FLUT,2024-12-31,margin_sanity,pass,adj. EBITDA margin 15.1%
+FLUT,2025-12-31,debt_vs_schedule,pass,"term debt 12,299m vs schedule 12,299m (+0%)"
+FLUT,2025-12-31,debt_consistency,pass,"non-current + current 12,266m vs debt used 12,299m (-0.3%)"
+FLUT,2025-12-31,margin_sanity,pass,adj. EBITDA margin 13.9%
+JAZZ,2021-12-31,debt_vs_schedule,pass,"term debt 6,050m vs schedule 6,395m (-5%)"
+JAZZ,2021-12-31,debt_consistency,pass,"non-current + current 6,050m vs debt used 6,050m (+0.0%)"
+JAZZ,2021-12-31,margin_sanity,pass,adj. EBITDA margin 24.1%
+JAZZ,2022-12-31,debt_vs_schedule,pass,"term debt 5,724m vs schedule 5,828m (-2%)"
+JAZZ,2022-12-31,debt_consistency,pass,"non-current + current 5,724m vs debt used 5,724m (+0.0%)"
+JAZZ,2022-12-31,margin_sanity,pass,adj. EBITDA margin 31.7%
+JAZZ,2023-12-31,debt_vs_schedule,pass,"term debt 5,713m vs schedule 5,798m (-1%)"
+JAZZ,2023-12-31,debt_consistency,pass,"non-current + current 5,713m vs debt used 5,713m (+0.0%)"
+JAZZ,2023-12-31,margin_sanity,pass,adj. EBITDA margin 32.7%
+JAZZ,2024-12-31,debt_vs_schedule,pass,"term debt 6,109m vs schedule 6,192m (-1%)"
+JAZZ,2024-12-31,debt_consistency,pass,"non-current + current 6,109m vs debt used 6,109m (+0.0%)"
+JAZZ,2024-12-31,margin_sanity,pass,adj. EBITDA margin 34.6%
+JAZZ,2025-12-31,debt_vs_schedule,info,"term debt 5,358m vs schedule 5,410m (-1%) - schedule has no 'after year 5' line, so it is partial"
+JAZZ,2025-12-31,debt_consistency,pass,"non-current + current 5,358m vs debt used 5,358m (+0.0%)"
+JAZZ,2025-12-31,margin_sanity,pass,adj. EBITDA margin 29.0%
+JCI,2022-09-30,debt_vs_schedule,pass,"term debt 8,324m vs schedule 8,324m (+0%)"
+JCI,2022-09-30,debt_consistency,pass,"non-current + current 8,960m vs debt used 8,993m (-0.4%)"
+JCI,2022-09-30,margin_sanity,pass,adj. EBITDA margin 14.3%
+JCI,2023-09-30,debt_vs_schedule,pass,"term debt 8,463m vs schedule 8,498m (-0%)"
+JCI,2023-09-30,debt_consistency,pass,"non-current + current 8,824m vs debt used 8,824m (+0.0%)"
+JCI,2023-09-30,margin_sanity,pass,adj. EBITDA margin 10.8%
+JCI,2024-09-30,debt_vs_schedule,pass,"term debt 8,540m vs schedule 8,568m (-0%)"
+JCI,2024-09-30,debt_consistency,pass,"non-current + current 9,493m vs debt used 9,493m (+0.0%)"
+JCI,2024-09-30,margin_sanity,pass,adj. EBITDA margin 12.8%
+JCI,2025-09-30,debt_vs_schedule,pass,"term debt 9,157m vs schedule 9,195m (-0%)"
+JCI,2025-09-30,debt_consistency,pass,"non-current + current 9,880m vs debt used 9,880m (+0.0%)"
+JCI,2025-09-30,margin_sanity,pass,adj. EBITDA margin 14.6%
+JCI,2026-09-30,debt_vs_schedule,pass,"term debt 8,599m vs schedule 8,631m (-0%)"
+JCI,2026-09-30,debt_consistency,pass,"non-current + current 9,277m vs debt used 9,277m (+0.0%)"
+JCI,2026-09-30,margin_sanity,pass,adj. EBITDA margin 18.3%
+LIN,2021-12-31,debt_vs_schedule,pass,"term debt 13,044m vs schedule 13,044m (+0%)"
+LIN,2021-12-31,debt_consistency,pass,"non-current + current 14,207m vs debt used 14,207m (+0.0%)"
+LIN,2021-12-31,margin_sanity,pass,adj. EBITDA margin 31.9%
+LIN,2022-12-31,debt_vs_schedule,pass,"term debt 13,797m vs schedule 13,797m (+0%)"
+LIN,2022-12-31,debt_consistency,pass,"non-current + current 17,914m vs debt used 17,914m (+0.0%)"
+LIN,2022-12-31,margin_sanity,pass,adj. EBITDA margin 29.2%
+LIN,2023-12-31,debt_vs_schedule,pass,"term debt 14,660m vs schedule 14,660m (+0%)"
+LIN,2023-12-31,debt_consistency,pass,"non-current + current 19,373m vs debt used 19,373m (+0.0%)"
+LIN,2023-12-31,margin_sanity,pass,adj. EBITDA margin 36.6%
+LIN,2024-12-31,debt_vs_schedule,pass,"term debt 17,400m vs schedule 17,400m (+0%)"
+LIN,2024-12-31,debt_consistency,pass,"non-current + current 21,623m vs debt used 21,623m (+0.0%)"
+LIN,2024-12-31,margin_sanity,pass,adj. EBITDA margin 38.2%
+LIN,2025-12-31,debt_vs_schedule,pass,"term debt 22,479m vs schedule 22,479m (+0%)"
+LIN,2025-12-31,debt_consistency,pass,"non-current + current 26,989m vs debt used 26,989m (+0.0%)"
+LIN,2025-12-31,margin_sanity,pass,adj. EBITDA margin 38.0%
+MDT,2022-04-29,debt_vs_schedule,pass,"term debt 24,114m vs schedule 24,275m (-1%)"
+MDT,2022-04-29,debt_consistency,pass,"non-current + current 24,114m vs debt used 24,114m (+0.0%)"
+MDT,2022-04-29,margin_sanity,pass,adj. EBITDA margin 28.9%
+MDT,2023-04-28,debt_vs_schedule,pass,"term debt 24,364m vs schedule 24,553m (-1%)"
+MDT,2023-04-28,debt_consistency,pass,"non-current + current 24,364m vs debt used 24,364m (+0.0%)"
+MDT,2023-04-28,margin_sanity,pass,adj. EBITDA margin 26.9%
+MDT,2024-04-26,debt_vs_schedule,pass,"term debt 23,951m vs schedule 25,189m (-5%)"
+MDT,2024-04-26,debt_consistency,pass,"non-current + current 25,024m vs debt used 25,024m (+0.0%)"
+MDT,2024-04-26,margin_sanity,pass,adj. EBITDA margin 25.9%
+MDT,2025-04-25,debt_vs_schedule,pass,"term debt 28,516m vs schedule 28,692m (-1%)"
+MDT,2025-04-25,debt_consistency,pass,"non-current + current 28,516m vs debt used 28,516m (+0.0%)"
+MDT,2025-04-25,margin_sanity,pass,adj. EBITDA margin 27.0%
+MDT,2026-04-24,debt_vs_schedule,pass,"term debt 27,961m vs schedule 28,132m (-1%)"
+MDT,2026-04-24,debt_consistency,pass,"non-current + current 27,961m vs debt used 27,961m (+0.0%)"
+MDT,2026-04-24,margin_sanity,pass,adj. EBITDA margin 26.6%
+NVT,2021-12-31,debt_vs_schedule,pass,"term debt 999m vs schedule 1,006m (-1%)"
+NVT,2021-12-31,debt_consistency,pass,non-current + current 999m vs debt used 999m (+0.0%)
+NVT,2021-12-31,margin_sanity,pass,adj. EBITDA margin 19.7%
+NVT,2022-12-31,debt_vs_schedule,pass,"term debt 1,083m vs schedule 1,089m (-1%)"
+NVT,2022-12-31,debt_consistency,pass,"non-current + current 1,083m vs debt used 1,083m (+0.0%)"
+NVT,2022-12-31,margin_sanity,pass,adj. EBITDA margin 18.1%
+NVT,2023-12-31,debt_vs_schedule,pass,"term debt 1,781m vs schedule 1,792m (-1%)"
+NVT,2023-12-31,debt_consistency,pass,"non-current + current 1,781m vs debt used 1,781m (+0.0%)"
+NVT,2023-12-31,margin_sanity,pass,adj. EBITDA margin 22.6%
+NVT,2024-12-31,debt_vs_schedule,pass,"term debt 2,155m vs schedule 2,166m (-1%)"
+NVT,2024-12-31,debt_consistency,pass,"non-current + current 2,155m vs debt used 2,155m (+0.0%)"
+NVT,2024-12-31,margin_sanity,pass,adj. EBITDA margin 23.6%
+NVT,2025-12-31,debt_vs_schedule,pass,"term debt 1,560m vs schedule 1,568m (-1%)"
+NVT,2025-12-31,debt_consistency,pass,"non-current + current 1,560m vs debt used 1,560m (+0.0%)"
+NVT,2025-12-31,margin_sanity,pass,adj. EBITDA margin 22.0%
+PNR,2021-12-31,debt_vs_schedule,pass,term debt 894m vs schedule 903m (-1%)
+PNR,2021-12-31,debt_consistency,pass,non-current + current 894m vs debt used 894m (+0.0%)
+PNR,2021-12-31,margin_sanity,pass,adj. EBITDA margin 20.0%
+PNR,2022-12-31,debt_vs_schedule,pass,"term debt 2,317m vs schedule 2,339m (-1%)"
+PNR,2022-12-31,debt_consistency,pass,"non-current + current 2,317m vs debt used 2,317m (+0.0%)"
+PNR,2022-12-31,margin_sanity,pass,adj. EBITDA margin 18.8%
+PNR,2023-12-31,debt_vs_schedule,pass,"term debt 1,988m vs schedule 2,007m (-1%)"
+PNR,2023-12-31,debt_consistency,pass,"non-current + current 1,988m vs debt used 1,988m (+0.0%)"
+PNR,2023-12-31,margin_sanity,pass,adj. EBITDA margin 22.2%
+PNR,2024-12-31,debt_vs_schedule,pass,"term debt 1,648m vs schedule 1,663m (-1%)"
+PNR,2024-12-31,debt_consistency,pass,"non-current + current 1,639m vs debt used 1,648m (-0.6%)"
+PNR,2024-12-31,margin_sanity,pass,adj. EBITDA margin 24.2%
+PNR,2025-12-31,debt_vs_schedule,pass,"term debt 1,639m vs schedule 1,653m (-1%)"
+PNR,2025-12-31,debt_consistency,pass,"non-current + current 1,639m vs debt used 1,639m (+0.0%)"
+PNR,2025-12-31,margin_sanity,pass,adj. EBITDA margin 25.8%
+PRGO,2021-12-31,debt_vs_schedule,pass,"term debt 3,520m vs schedule 3,539m (-1%)"
+PRGO,2021-12-31,debt_consistency,pass,"non-current + current 3,520m vs debt used 3,520m (+0.0%)"
+PRGO,2021-12-31,margin_sanity,pass,adj. EBITDA margin 22.6%
+PRGO,2022-12-31,debt_vs_schedule,pass,"term debt 4,107m vs schedule 4,153m (-1%)"
+PRGO,2022-12-31,debt_consistency,pass,"non-current + current 4,107m vs debt used 4,107m (+0.0%)"
+PRGO,2022-12-31,margin_sanity,pass,adj. EBITDA margin 10.4%
+PRGO,2023-12-31,debt_vs_schedule,pass,"term debt 4,073m vs schedule 4,117m (-1%)"
+PRGO,2023-12-31,debt_consistency,pass,"non-current + current 4,073m vs debt used 4,073m (+0.0%)"
+PRGO,2023-12-31,margin_sanity,pass,adj. EBITDA margin 13.9%
+PRGO,2024-12-31,debt_vs_schedule,pass,"term debt 3,618m vs schedule 3,664m (-1%)"
+PRGO,2024-12-31,debt_consistency,pass,"non-current + current 3,618m vs debt used 3,618m (+0.0%)"
+PRGO,2024-12-31,margin_sanity,pass,adj. EBITDA margin 13.2%
+PRGO,2025-12-31,debt_vs_schedule,pass,"term debt 3,640m vs schedule 3,678m (-1%)"
+PRGO,2025-12-31,debt_consistency,pass,"non-current + current 3,640m vs debt used 3,640m (+0.0%)"
+PRGO,2025-12-31,margin_sanity,pass,adj. EBITDA margin 14.7%
+STE,2022-03-31,debt_vs_schedule,pass,"term debt 2,945m vs schedule 2,971m (-1%)"
+STE,2022-03-31,debt_consistency,pass,"non-current + current 3,088m vs debt used 3,088m (+0.0%)"
+STE,2022-03-31,margin_sanity,pass,adj. EBITDA margin 25.5%
+STE,2023-03-31,debt_vs_schedule,pass,"term debt 3,019m vs schedule 3,040m (-1%)"
+STE,2023-03-31,debt_consistency,pass,"non-current + current 3,079m vs debt used 3,079m (+0.0%)"
+STE,2023-03-31,margin_sanity,pass,adj. EBITDA margin 41.4%
+STE,2024-03-31,debt_vs_schedule,pass,"term debt 3,120m vs schedule 3,058m (+2%)"
+STE,2024-03-31,debt_consistency,pass,"non-current + current 3,206m vs debt used 3,206m (+0.0%)"
+STE,2024-03-31,margin_sanity,pass,adj. EBITDA margin 28.1%
+STE,2025-03-31,debt_vs_schedule,pass,"term debt 1,919m vs schedule 1,934m (-1%)"
+STE,2025-03-31,debt_consistency,pass,"non-current + current 2,044m vs debt used 2,044m (+0.0%)"
+STE,2025-03-31,margin_sanity,pass,adj. EBITDA margin 25.3%
+STE,2026-03-31,debt_vs_schedule,pass,"term debt 1,813m vs schedule 1,827m (-1%)"
+STE,2026-03-31,debt_consistency,pass,"non-current + current 1,932m vs debt used 1,932m (+0.0%)"
+STE,2026-03-31,margin_sanity,pass,adj. EBITDA margin 27.4%
+STX,2022-07-01,debt_vs_schedule,pass,"term debt 5,715m vs schedule 5,130m (+11%)"
+STX,2022-07-01,debt_consistency,pass,"non-current + current 5,646m vs debt used 5,715m (-1.2%)"
+STX,2022-07-01,margin_sanity,pass,adj. EBITDA margin 20.8%
+STX,2023-06-30,debt_vs_schedule,pass,"term debt 5,518m vs schedule 5,455m (+1%)"
+STX,2023-06-30,debt_consistency,pass,"non-current + current 5,451m vs debt used 5,518m (-1.2%)"
+STX,2023-06-30,margin_sanity,pass,adj. EBITDA margin 2.6%
+STX,2024-06-28,debt_vs_schedule,pass,"term debt 5,729m vs schedule 5,250m (+9%)"
+STX,2024-06-28,debt_consistency,pass,"non-current + current 5,674m vs debt used 5,729m (-1.0%)"
+STX,2024-06-28,margin_sanity,pass,adj. EBITDA margin 12.0%
+STX,2025-06-27,debt_vs_schedule,pass,"term debt 5,046m vs schedule 5,046m (+0%)"
+STX,2025-06-27,debt_consistency,pass,"non-current + current 4,995m vs debt used 5,046m (-1.0%)"
+STX,2025-06-27,margin_sanity,pass,adj. EBITDA margin 24.4%
+STX,2026-07-03,debt_vs_schedule,pass,"term debt 3,603m vs schedule 3,603m (+0%)"
+STX,2026-07-03,debt_consistency,pass,"non-current + current 3,565m vs debt used 3,603m (-1.1%)"
+STX,2026-07-03,margin_sanity,pass,adj. EBITDA margin 36.4%
+SW,2022-12-31,margin_sanity,pass,adj. EBITDA margin 16.6%
+SW,2023-12-31,debt_consistency,pass,"non-current + current 3,747m vs debt used 3,747m (+0.0%)"
+SW,2023-12-31,margin_sanity,pass,adj. EBITDA margin 17.2%
+SW,2024-12-31,debt_vs_schedule,info,"term debt 13,595m vs schedule 5,773m (+135%) - schedule has no 'after year 5' line, so it is partial"
+SW,2024-12-31,debt_consistency,pass,"non-current + current 13,595m vs debt used 13,595m (+0.0%)"
+SW,2024-12-31,margin_sanity,pass,adj. EBITDA margin 13.1%
+SW,2025-12-31,debt_vs_schedule,info,"term debt 13,773m vs schedule 5,458m (+152%) - schedule has no 'after year 5' line, so it is partial"
+SW,2025-12-31,debt_consistency,pass,"non-current + current 13,773m vs debt used 13,773m (+0.0%)"
+SW,2025-12-31,margin_sanity,pass,adj. EBITDA margin 15.7%
+TEL,2022-09-30,debt_vs_schedule,pass,"term debt 4,206m vs schedule 4,244m (-1%)"
+TEL,2022-09-30,debt_consistency,pass,"non-current + current 4,206m vs debt used 4,206m (+0.0%)"
+TEL,2022-09-30,margin_sanity,pass,adj. EBITDA margin 22.6%
+TEL,2023-09-29,debt_vs_schedule,pass,"term debt 4,211m vs schedule 4,246m (-1%)"
+TEL,2023-09-29,debt_consistency,pass,"non-current + current 4,211m vs debt used 4,211m (+0.0%)"
+TEL,2023-09-29,margin_sanity,pass,adj. EBITDA margin 20.1%
+TEL,2024-09-27,debt_vs_schedule,pass,"term debt 4,203m vs schedule 4,238m (-1%)"
+TEL,2024-09-27,debt_consistency,pass,"non-current + current 4,203m vs debt used 4,203m (+0.0%)"
+TEL,2024-09-27,margin_sanity,pass,adj. EBITDA margin 23.7%
+TEL,2025-09-26,debt_vs_schedule,pass,"term debt 5,694m vs schedule 5,753m (-1%)"
+TEL,2025-09-26,debt_consistency,pass,"non-current + current 5,694m vs debt used 5,694m (+0.0%)"
+TEL,2025-09-26,margin_sanity,pass,adj. EBITDA margin 24.3%
+TEL,2026-09-25,debt_vs_schedule,pass,"term debt 5,639m vs schedule 5,696m (-1%)"
+TEL,2026-09-25,debt_consistency,pass,"non-current + current 5,639m vs debt used 5,639m (+0.0%)"
+TEL,2026-09-25,margin_sanity,pass,adj. EBITDA margin 26.1%
+TT,2021-12-31,debt_vs_schedule,pass,"term debt 4,842m vs schedule 4,842m (+0%)"
+TT,2021-12-31,debt_consistency,pass,"non-current + current 4,842m vs debt used 4,842m (+0.0%)"
+TT,2021-12-31,margin_sanity,pass,adj. EBITDA margin 17.6%
+TT,2022-12-31,debt_vs_schedule,pass,"term debt 4,836m vs schedule 4,836m (+0%)"
+TT,2022-12-31,debt_consistency,pass,"non-current + current 4,836m vs debt used 4,836m (+0.0%)"
+TT,2022-12-31,margin_sanity,pass,adj. EBITDA margin 18.3%
+TT,2023-12-31,debt_vs_schedule,pass,"term debt 4,780m vs schedule 4,780m (+0%)"
+TT,2023-12-31,debt_consistency,pass,"non-current + current 4,780m vs debt used 4,780m (+0.0%)"
+TT,2023-12-31,margin_sanity,pass,adj. EBITDA margin 19.4%
+TT,2024-12-31,debt_vs_schedule,pass,"term debt 4,770m vs schedule 4,770m (+0%)"
+TT,2024-12-31,debt_consistency,pass,"non-current + current 4,770m vs debt used 4,770m (+0.0%)"
+TT,2024-12-31,margin_sanity,pass,adj. EBITDA margin 20.6%
+TT,2025-12-31,debt_vs_schedule,pass,"term debt 4,615m vs schedule 4,615m (+0%)"
+TT,2025-12-31,debt_consistency,pass,"non-current + current 4,615m vs debt used 4,615m (+0.0%)"
+TT,2025-12-31,margin_sanity,pass,adj. EBITDA margin 21.5%
+ACN,2026-08-31,years_available,pass,5 fiscal years
+ADNT,2026-09-30,years_available,pass,5 fiscal years
+ALKS,2025-12-31,years_available,pass,5 fiscal years
+ALLE,2025-12-31,years_available,pass,5 fiscal years
+AON,2025-12-31,years_available,pass,5 fiscal years
+CRH,2025-12-31,years_available,pass,5 fiscal years
+ETN,2025-12-31,years_available,pass,5 fiscal years
+FLUT,2025-12-31,years_available,pass,4 fiscal years
+JAZZ,2025-12-31,years_available,pass,5 fiscal years
+JCI,2026-09-30,years_available,pass,5 fiscal years
+LIN,2025-12-31,years_available,pass,5 fiscal years
+MDT,2026-04-24,years_available,pass,5 fiscal years
+NVT,2025-12-31,years_available,pass,5 fiscal years
+PNR,2025-12-31,years_available,pass,5 fiscal years
+PRGO,2025-12-31,years_available,pass,5 fiscal years
+STE,2026-03-31,years_available,pass,5 fiscal years
+STX,2026-07-03,years_available,pass,5 fiscal years
+SW,2025-12-31,years_available,pass,4 fiscal years
+TEL,2026-09-25,years_available,pass,5 fiscal years
+TT,2025-12-31,years_available,pass,5 fiscal years
