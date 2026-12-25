@@ -176,6 +176,9 @@ The recommendation rules are printed in every memo:
 
 ## Future work
 
+Tracked as [issues](https://github.com/smadhu6364-beep/irish-corporate-credit/issues) in two milestones (v1.1 quarterly monitoring, v2.0 analyst workflow).
+
+
 - **LLM-drafted memo narrative (Claude API).** Pass the metric table and spread trail to a model that writes the narrative sections. Every number would be cited to its accession, and any number not in the table would be rejected, so the model drafts text and never invents figures.
 - **Real-time triggers.** Use EDGAR's RSS feed to rerun one company the moment it files an 8-K, 10-Q or 10-K, instead of a weekly schedule.
 - **Last-twelve-months spreads** built from 10-Qs, so ratios update every quarter and not only the debt.
@@ -191,6 +194,12 @@ pip install -r requirements.txt
 python run.py            # uses cached filings in data/raw (downloads anything missing)
 python run.py --refresh  # re-download everything from SEC
 python -m pytest -q      # 60 tests, no network needed
+```
+
+Or with Docker, no Python setup (image published to GitHub Packages on each release):
+
+```bash
+docker run --rm -v "$PWD/out:/app/outputs" ghcr.io/smadhu6364-beep/irish-corporate-credit
 ```
 
 The tests use a made-up company ("TestCo", [tests/conftest.py](tests/conftest.py)). Its numbers can be checked by hand, and it includes the traps found in real filings: a quarterly value inside a 10-K, a 10-Q value, a restated year, and a post-year-end debt jump.
